@@ -5,8 +5,8 @@ set(VCPKG_BUILD_TYPE release)
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO stdware/qmsetup
-    REF c51df7273010f120044b42d19557bcaf02901b30
-    SHA512 f326a4c21c51eab13e6d4c6252668240cc417e96ff1006e5404ee70c187db6e2168dc2d60a710eb700235a60d672d24d1a8310da771dc2109dce7ea26c53aa72
+    REF e7f420a8980cc71b03eb2e07d4241c9f5cb314e9
+    SHA512 12318367b7321a5af0cff45b57f470a1341ac7b22f554574eb42ef442b438d30b2a59961cbe6a6395ddd9b38404f487a1f425773c0e1b940dcf376822dcb2797
 )
 
 # The triplet decides how the runtime is linked, so qmsetup is told what the triplet said rather
